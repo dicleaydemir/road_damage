@@ -1,0 +1,6 @@
+﻿Cracks-and-Potholes-in-Road-Images-Dataset/
+__pycache__/
+*.pyc
+artifacts/*.npy
+artifacts/*.pkl
+.vscode/
